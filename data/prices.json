@@ -2086,5 +2086,23 @@
     "brand": "7-Eleven",
     "address": "68-74 MOLONG RD, ORANGE NSW 2800",
     "price_cpl": 239.9
+  },
+  {
+    "timestamp": "2026-12-30T09:37:17.890628+11:00",
+    "day_of_week": "Wednesday",
+    "station_code": "18159",
+    "station_name": "BP North Orange",
+    "brand": "BP",
+    "address": "5 Hanrahan Place, ORANGE NSW 2800",
+    "price_cpl": 237.5
+  },
+  {
+    "timestamp": "2026-12-30T09:37:17.890628+11:00",
+    "day_of_week": "Wednesday",
+    "station_code": "18258",
+    "station_name": "7-Eleven Orange North",
+    "brand": "7-Eleven",
+    "address": "68-74 MOLONG RD, ORANGE NSW 2800",
+    "price_cpl": 239.9
   }
 ]
